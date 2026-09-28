@@ -52,7 +52,7 @@
   "hashbang_ruby": {
     "prefix": "!env",
     "body": [
-      "#!${1|/usr/bin/env ruby,/usr/local/opt/ruby/bin/ruby|}\n\n"
+      "#!${1|/usr/bin/env ruby,/opt/homebrew/opt/ruby/bin/ruby|}\n\n"
     ]
   },
   "rubocop_disable_enable": {

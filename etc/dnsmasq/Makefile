@@ -2,7 +2,7 @@
 # dnsmasq: enable local .test TLD
 # ----------------------------------------------------------------------------
 
-prefix ?= /usr/local
+prefix ?= /opt/homebrew
 
 include ../../common.mk
 

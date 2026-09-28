@@ -1,4 +1,4 @@
-#! /usr/local/bin/bash
+#! /opt/homebrew/bin/bash
 # alias: brew last
 #:  * `last` [args...]
 #:    `brew last` is an alias for `brew last-update`

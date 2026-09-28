@@ -31,10 +31,9 @@ if path is -f $XDG_CONFIG_HOME/user-dirs.dirs
 end
 
 # Homebrew
-if path is -d /home/linuxbrew/.linuxbrew
-    set -gx HOMEBREW_PREFIX /home/linuxbrew/.linuxbrew
-else if path is -d /usr/local/Homebrew /opt/homebrew; and command -q brew
-    set -gx HOMEBREW_PREFIX (brew --prefix)
+set -l brew_prefixes /home/linuxbrew/.linuxbrew /opt/homebrew /usr/local
+if set -l brew (path filter -x $brew_prefixes/bin/brew)
+    set -gx HOMEBREW_PREFIX ($brew[1] --prefix)
 end
 
 # Cygwin/MSYS

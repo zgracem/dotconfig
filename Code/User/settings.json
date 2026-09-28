@@ -11,7 +11,7 @@
   "code-runner.executorMap": {
     "applescript": "osascript -ss",
     "erb": "erb -T-",
-    "fish": "env TERM=dumb /usr/local/bin/fish",
+    "fish": "env TERM=dumb /opt/homebrew/bin/fish",
     "html": "links -html-margin 0 -dump",
     "jq": "jq --null-input --from-file",
     "makefile": "cd $dir && gnumake -n",
@@ -22,7 +22,7 @@
     "sass": "sass --no-source-map --trace",
     "scss": "sass --no-source-map --trace",
     "sed": "pbpaste | gsed -E -f",
-    "shellscript": "/usr/local/bin/bash",
+    "shellscript": "/opt/homebrew/bin/bash",
     "slim": "slimrb --option format=:html --option sort_attrs=false --option tabsize=2 --pretty --trace",
     "troff": "man -Pcat"
   },
@@ -120,18 +120,18 @@
   "files.insertFinalNewline": true,
   "files.readonlyFromPermissions": true,
   "files.trimTrailingWhitespace": true,
-  "fish.path.fish": "/usr/local/bin/fish",
-  "fish.path.fish_indent": "/usr/local/bin/fish_indent",
+  "fish.path.fish": "/opt/homebrew/bin/fish",
+  "fish.path.fish_indent": "/opt/homebrew/bin/fish_indent",
   "git.blame.statusBarItem.enabled": true,
   "git.blame.statusBarItem.template": "${subject} – ${authorName}, ${authorDateAgo}",
   "git.defaultCloneDirectory": "/Users/zozo/src/github.com",
   "git.openDiffOnClick": false,
   "git.openRepositoryInParentFolders": "never",
-  "git.path": "/usr/local/bin/git",
+  "git.path": "/opt/homebrew/bin/git",
   "git.repositoryScanMaxDepth": -1,
   "html.format.wrapLineLength": 0,
   "insertGuid.showCodeSnippets": false,
-  "jqPlayground.binaryPath": "/usr/local/bin/jq",
+  "jqPlayground.binaryPath": "/opt/homebrew/bin/jq",
   "js.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
   "json.maxItemsComputed": 16384,
   "maptz.regionfolder": {
@@ -228,10 +228,10 @@
   ],
   "settingsSync.keybindingsPerPlatform": false,
   "shellcheck.exclude": ["1090", "1091"],
-  "shellcheck.executablePath": "/usr/local/bin/shellcheck",
+  "shellcheck.executablePath": "/opt/homebrew/bin/shellcheck",
   "shellcheck.useWorkspaceRootAsCwd": true,
   "shellformat.flag": "--func-next-line --indent=2 --case-indent --binary-next-line",
-  "shellformat.path": "/usr/local/bin/shfmt",
+  "shellformat.path": "/opt/homebrew/bin/shfmt",
   "slimLint.executablePath": "/Users/zozo/.local/share/rbenv/shims/slim-lint",
   "solargraph.formatting": false,
   "sortJSON.contextMenu": {
@@ -259,7 +259,7 @@
   "terminal.external.osxExec": "iTerm.app",
   "terminal.integrated.automationProfile.osx": {
     "icon": "terminal-bash",
-    "path": "/usr/local/bin/bash"
+    "path": "/opt/homebrew/bin/bash"
   },
   "terminal.integrated.automationProfile.windows": {
     "icon": "terminal-bash",
@@ -291,11 +291,11 @@
   "terminal.integrated.profiles.osx": {
     "bash": {
       "icon": "terminal-bash",
-      "path": "/usr/local/bin/bash"
+      "path": "/opt/homebrew/bin/bash"
     },
     "fish": {
       "icon": "terminal",
-      "path": "/usr/local/bin/fish"
+      "path": "/opt/homebrew/bin/fish"
     }
   },
   "terminal.integrated.profiles.windows": {
@@ -363,7 +363,7 @@
   "xmlTools.splitXmlnsOnFormat": false,
   "yaml.extension.recommendations": false,
   "yaml.format.enable": false,
-  "yaml.maxItemsComputed": 16384,
+  "yaml.maxItemsComputed": 32768,
   "yaml.schemaStore.enable": false,
   "yard.tags.paramNameBeforeType": true,
   "[applescript]": {

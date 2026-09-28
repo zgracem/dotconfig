@@ -1,5 +1,5 @@
 # ----------------------------------------------------------------------------
-# Install files to /etc and /usr/local/etc
+# Install files to /etc and /opt/homebrew/etc
 # ----------------------------------------------------------------------------
 
 include ../../common.mk

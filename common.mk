@@ -36,9 +36,9 @@ GIT_STAGING := $(wildcard ~/src/github.com)
 # Use Homebrew tools on macOS
 OS = $(shell uname -s)
 ifeq ($(OS),Darwin)
-ifeq ($(shell command -v brew),/usr/local/bin/brew)
-SHELL := /usr/local/bin/bash
-GNUBIN := /usr/local/opt/coreutils/libexec/gnubin
+ifeq ($(shell command -v brew),/opt/homebrew/bin/brew)
+SHELL := /opt/homebrew/bin/bash
+GNUBIN := /opt/homebrew/opt/coreutils/libexec/gnubin
 else
 SHELL := /bin/bash
 GNUBIN := /usr/bin

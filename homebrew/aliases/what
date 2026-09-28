@@ -1,4 +1,4 @@
-#! /usr/local/bin/bash
+#! /opt/homebrew/bin/bash
 # alias: brew what
 #:  * `what` [args...]
 #:    `brew what` is an alias for `brew which-command`

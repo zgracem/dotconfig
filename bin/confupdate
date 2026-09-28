@@ -14,7 +14,7 @@ end
 
 function main -d "Update configuration from GitHub"
     switch $hostname
-        case Citadel.local Pomona
+        case Selene.local Pomona
             echo -s "No need for " (set_color $fish_color_command) (status basename) (set_color normal) " on this host :)"
             return
         case Alyx GlaDOS phosphor.pink

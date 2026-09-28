@@ -2,14 +2,14 @@
 
 <!-- spellcheck-off -->
 
-This folder contains files that are installed to `/etc` and `/usr/local/etc` by
+This folder contains files that are installed to `/etc` and `/opt/homebrew/etc` by
 various Makefiles.
 
 ## man.conf(5)
 
 Installs custom paths and tools for [man.conf(5)] in `/etc`.
 
-macOS-only; assumes Homebrew installed in `/usr/local`.
+macOS-only; assumes Homebrew installed in `/opt/homebrew`.
 
 ```sh
 brew install diffutils groff less xz

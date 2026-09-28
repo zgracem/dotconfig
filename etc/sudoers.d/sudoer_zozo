@@ -2,7 +2,7 @@
 # vim:ft=ssh_config
 
 # use Homebrew vim
-Defaults editor = "/usr/local/bin/vim"
+Defaults editor = "/opt/homebrew/bin/vim"
 
 # pass important multiplexer-related variables
 Defaults env_keep += "STY TMUX"

@@ -12,64 +12,69 @@ PATH=/usr/local/bin:/usr/local/sbin:$PATH
 MANPATH=/usr/local/share/man:$MANPATH
 INFOPATH=/usr/local/share/info:$INFOPATH
 
+# /opt/homebrew
+PATH=/opt/homebrew/bin:/opt/homebrew/sbin:$PATH
+MANPATH=/opt/homebrew/share/man:$MANPATH
+INFOPATH=/opt/homebrew/share/info:$INFOPATH
+
 # -----------------------------------------------------------------------------
 # macOS
 # -----------------------------------------------------------------------------
 
 # Homebrew
-if [ -x /usr/local/bin/brew ]; then
+if [ -x /opt/homebrew/bin/brew ]; then
   # GNU coreutils (w/out `g` prefix)
-  PATH=/usr/local/opt/coreutils/libexec/gnubin:$PATH
-  MANPATH=/usr/local/opt/coreutils/libexec/gnuman:$MANPATH
-  #INFOPATH linked to /usr/local/share/info
+  PATH=/opt/homebrew/opt/coreutils/libexec/gnubin:$PATH
+  MANPATH=/opt/homebrew/opt/coreutils/libexec/gnuman:$MANPATH
+  #INFOPATH linked to /opt/homebrew/share/info
 
   # GNU findutils (w/out `g` prefix)
-  PATH=/usr/local/opt/findutils/libexec/gnubin:$PATH
-  MANPATH=/usr/local/opt/findutils/share/man:$MANPATH
-  INFOPATH=/usr/local/opt/findutils/share/info:$PATH
+  PATH=/opt/homebrew/opt/findutils/libexec/gnubin:$PATH
+  MANPATH=/opt/homebrew/opt/findutils/share/man:$MANPATH
+  INFOPATH=/opt/homebrew/opt/findutils/share/info:$PATH
 
   # GNU grep (w/out `g` prefix)
-  PATH=/usr/local/opt/grep/libexec/gnubin:$PATH
-  MANPATH=/usr/local/opt/grep/share/man:$MANPATH
-  INFOPATH=/usr/local/opt/grep/share/info:$PATH
+  PATH=/opt/homebrew/opt/grep/libexec/gnubin:$PATH
+  MANPATH=/opt/homebrew/opt/grep/share/man:$MANPATH
+  INFOPATH=/opt/homebrew/opt/grep/share/info:$PATH
 
   # GNU sed (w/out `g` prefix)
-  PATH=/usr/local/opt/gnu-sed/libexec/gnubin:$PATH
-  MANPATH=/usr/local/opt/gnu-sed/share/man:$MANPATH
-  #INFOPATH linked to /usr/local/share/info
+  PATH=/opt/homebrew/opt/gnu-sed/libexec/gnubin:$PATH
+  MANPATH=/opt/homebrew/opt/gnu-sed/share/man:$MANPATH
+  #INFOPATH linked to /opt/homebrew/share/info
 
   # GNU tar (w/out `g` prefix)
-  PATH=/usr/local/opt/gnu-tar/libexec/gnubin:$PATH
-  MANPATH=/usr/local/opt/gnu-tar/share/man:$MANPATH
-  #INFOPATH linked to /usr/local/share/info
+  PATH=/opt/homebrew/opt/gnu-tar/libexec/gnubin:$PATH
+  MANPATH=/opt/homebrew/opt/gnu-tar/share/man:$MANPATH
+  #INFOPATH linked to /opt/homebrew/share/info
 
   # llvm
-  PATH=/usr/local/opt/llvm/bin:$PATH
-  MANPATH=/usr/local/opt/llvm/share/man:$MANPATH
+  PATH=/opt/homebrew/opt/llvm/bin:$PATH
+  MANPATH=/opt/homebrew/opt/llvm/share/man:$MANPATH
 
   # curl
-  PATH=/usr/local/opt/curl/bin:$PATH
-  MANPATH=/usr/local/opt/curl/share/man:$MANPATH
+  PATH=/opt/homebrew/opt/curl/bin:$PATH
+  MANPATH=/opt/homebrew/opt/curl/share/man:$MANPATH
 
   # GNU i18n/l10n utilities
-  PATH=/usr/local/opt/gettext/bin:$PATH
-  MANPATH=/usr/local/opt/gettext/share/man:$MANPATH
-  INFOPATH=/usr/local/opt/gettext/share/info:$INFOPATH
+  PATH=/opt/homebrew/opt/gettext/bin:$PATH
+  MANPATH=/opt/homebrew/opt/gettext/share/man:$MANPATH
+  INFOPATH=/opt/homebrew/opt/gettext/share/info:$INFOPATH
 
   # OpenSSL
-  MANPATH=/usr/local/opt/openssl/share/man:$MANPATH
+  MANPATH=/opt/homebrew/opt/openssl/share/man:$MANPATH
 
   # ncurses
-  PATH=/usr/local/opt/ncurses/bin:$PATH
-  MANPATH=/usr/local/opt/ncurses/share/man:$MANPATH
+  PATH=/opt/homebrew/opt/ncurses/bin:$PATH
+  MANPATH=/opt/homebrew/opt/ncurses/share/man:$MANPATH
 
   # calendar
-  PATH=/usr/local/opt/calendar/bin:$PATH
-  MANPATH=/usr/local/opt/calendar/share/man:$MANPATH
+  PATH=/opt/homebrew/opt/calendar/bin:$PATH
+  MANPATH=/opt/homebrew/opt/calendar/share/man:$MANPATH
   export CALENDAR_DIR=$HOME/Developer/share/calendar/src
 
   # m4
-  PATH=/usr/local/opt/m4/bin:$PATH
+  PATH=/opt/homebrew/opt/m4/bin:$PATH
 fi
 
 # Xcode
@@ -77,7 +82,7 @@ if [ -x /usr/bin/xcode-select ]; then
   # HOSTNAME is undefined in POSIX but will always(?) be present on a Mac
   # shellcheck disable=SC2039
   case $HOSTNAME in
-    Citadel*)
+    Selene*)
       DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"
       ;;
     Erato*)
