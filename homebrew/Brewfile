@@ -99,7 +99,7 @@ brew "recode"
 brew "atomicparsley"
 brew "audiowaveform"
 brew "cdrdao"
-brew "ffmpeg-full"
+brew "ffmpeg-full", link: true
 brew "id3v2"
 brew "media-info"
 brew "mkvtoolnix"
@@ -261,6 +261,8 @@ brew "zgracem/formulae/zgm-calendar-data"
 # ----------------------------------------------------------------------------
 
 if OS.mac?
+  brew "omlahore/tap/removemacai"
+
   cask "alfred"
   cask "bettermouse"
   cask "fantastical"
@@ -323,9 +325,9 @@ if OS.mac?
   mas "Apple Configurator", id: 1037126344
   mas "GarageBand", id: 682658836
   mas "iMovie", id: 408981434
-  mas "Keynote", id: 409183694
-  mas "Numbers", id: 409203825
-  mas "Pages", id: 409201541
+  mas "Keynote", id: 361285480
+  mas "Numbers", id: 361304891
+  mas "Pages", id: 361309726
 end
 
 # ----------------------------------------------------------------------------
