@@ -1,0 +1,3 @@
+#!/usr/bin/env fish
+
+/usr/bin/flatpak run --command=protontricks-launch com.github.Matoking.protontricks $argv
