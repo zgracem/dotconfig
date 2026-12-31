@@ -54,10 +54,10 @@
   "editor.guides.bracketPairs": true,
   "editor.hideCursorInOverviewRuler": true,
   "editor.insertSpaces": true,
-  "editor.largeFileOptimizations": true,
+  "editor.largeFileOptimizations": false,
   "editor.lightbulb.enabled": "off",
   "editor.links": false,
-  "editor.maxTokenizationLineLength": 40960,
+  "editor.maxTokenizationLineLength": 51200,
   "editor.minimap.renderCharacters": false,
   "editor.minimap.showSlider": "always",
   "editor.multiCursorModifier": "ctrlCmd",
@@ -139,10 +139,15 @@
       "disableFolding": true
     }
   },
+  "markdown.experimental.richLinks.enabled": false,
   "markdown.extension.italic.indicator": "_",
   "markdown.extension.list.indentationSize": "inherit",
+  "markdown.extension.print.includeVscodeStylesheets": false,
   "markdown.extension.toc.levels": "1..3",
   "markdown.extension.toc.orderedList": true,
+  "markdown.preview.markEditorSelection": true,
+  "markdownlint.configFile": "${userHome}/.config/.markdownlint.yaml",
+  "markdownlint.focusMode": 1,
   "minify.css": {
     "roundingPrecision": -1
   },
@@ -243,15 +248,17 @@
     "sortJSONTypeReverse": false,
     "sortJSONValuesReverse": false
   },
-  "spellright.addToSystemDictionary": true,
+  "spellright.addToSystemDictionary": false,
   "spellright.configurationUpdate": false,
   "spellright.documentTypes": ["markdown", "git-commit"],
+  "spellright.groupDictionaries": false,
   "spellright.language": ["en_CA"],
   "spellright.notificationClassByParser": {
     "code": "information",
     "markdown": "warning",
     "plain": "warning"
   },
+  "spellright.suggestionsInHints": false,
   "synthwave84.disableGlow": true,
   "task.saveBeforeRun": "never",
   "telemetry.editStats.enabled": false,
@@ -347,6 +354,7 @@
   },
   "workbench.enableExperiments": false,
   "workbench.experimental.enableNewProfilesUI": true,
+  "workbench.experimental.modernUI": false,
   "workbench.externalBrowser": "firefox",
   "workbench.settings.enableNaturalLanguageSearch": false,
   "workbench.settings.showAISearchToggle": false,
@@ -354,6 +362,9 @@
   "workbench.tree.renderIndentGuides": "always",
   "workbench.view.alwaysShowHeaderActions": true,
   "xml.server.binary.args": "-Xmx1g",
+  "xml.server.binary.trustedHashes": [
+    "c5e9e2aee768eb69d041e9541cd0568a432ebd51c7fe9c1d7b7a1130b759475a"
+  ],
   "xml.server.preferBinary": true,
   "xml.server.vmargs": "-Xmx1g",
   "xml.server.workDir": "~/var/tmp/redhat.vscode-xml",
@@ -366,6 +377,8 @@
   "yaml.maxItemsComputed": 32768,
   "yaml.schemaStore.enable": false,
   "yard.tags.paramNameBeforeType": true,
+  "zenMode.fullScreen": false,
+  "zenMode.hideStatusBar": false,
   "[applescript]": {
     "editor.insertSpaces": false,
     "editor.tabSize": 4
@@ -443,6 +456,7 @@
     "editor.tabSize": 2
   },
   "[scss]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
     "editor.formatOnSave": false
   },
   "[shellscript]": {
